@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pernikahan Roy & Sabikah</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to bottom right, #fff9f3, #f8e7d1);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .card {
+      background: #fff;
+      border-radius: 20px;
+      padding: 40px 30px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      text-align: center;
+      max-width: 400px;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    h1 {
+      font-size: 22px;
+      color: #b6895b;
+      margin-bottom: 5px;
+    }
+    h2 {
+      font-size: 18px;
+      color: #444;
+      margin-top: 0;
+    }
+    .names {
+      font-size: 22px;
+      font-weight: bold;
+      color: #a2784f;
+      margin: 20px 0;
+    }
+    .details {
+      color: #555;
+      line-height: 1.6;
+      font-size: 14px;
+    }
+    .date {
+      margin: 15px 0;
+      font-weight: bold;
+      color: #7a5a3a;
+    }
+    .btn {
+      display: inline-block;
+      background: #c89f77;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      margin-top: 15px;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #b6895b;
+    }
+    footer {
+      margin-top: 25px;
+      font-size: 12px;
+      color: #999;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Bismillahirrahmanirrahim</h1>
+    <h2>Dengan memohon rahmat dan ridho Allah SWT</h2>
+    <div class="details">
+      Kami bermaksud menyelenggarakan akad dan resepsi pernikahan putra-putri kami:
+    </div>
+
+    <div class="names">Roy Bagus Segara &<br>Sabikah Putri Pratama</div>
+
+    <div class="details">
+      Putra ketiga dari Bapak Darsis Anggara & Ibu Sri Muntamah<br>
+      Putri pertama dari Bapak Robi Karnito & Ibu Sandrawati
+    </div>
+
+    <div class="date">Minggu, 01 Februari 2026<br>Pukul 09.30 WIB<br>Di rumah mempelai wanita</div>
+
+    <a href="https://maps.google.com" target="_blank" class="btn">Lihat Lokasi</a>
+
+    <footer>Terima kasih atas doa dan restu Anda 💛</footer>
+  </div>
+</body>
+</html>
